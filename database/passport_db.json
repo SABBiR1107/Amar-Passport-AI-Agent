@@ -1,0 +1,112 @@
+{
+  "fees_2026": {
+    "48": {
+      "5": {
+        "Regular": 4025,
+        "Express": 6325,
+        "Super Express": 8625
+      },
+      "10": {
+        "Regular": 5750,
+        "Express": 8050,
+        "Super Express": 10350
+      }
+    },
+    "64": {
+      "5": {
+        "Regular": 6325,
+        "Express": 8625,
+        "Super Express": 12075
+      },
+      "10": {
+        "Regular": 8050,
+        "Express": 10350,
+        "Super Express": 13800
+      }
+    }
+  },
+  "required_docs": {
+    "all_applicants": [
+      "Application Summary (MRP Form)",
+      "Payment Slip / Bank Challan",
+      "Passport-sized Photo (2 copies, 3.5cm x 4.5cm, white background)"
+    ],
+    "adult": [
+      "National ID Card (NID) – Original & Photocopy"
+    ],
+    "minor": [
+      "Birth Registration Certificate",
+      "Father's National ID Card (NID)",
+      "Mother's National ID Card (NID)"
+    ],
+    "senior": [
+      "National ID Card (NID) – Original & Photocopy"
+    ],
+    "government_employee": [
+      "GO (Government Order) or NOC (No Objection Certificate) from Employer"
+    ],
+    "name_change": [
+      "Marriage Registration Certificate (for married women)",
+      "Gazette Notification (for other name changes)"
+    ],
+    "profession_docs": {
+      "Student": ["Student ID Card or Institutional Certificate"],
+      "Doctor": ["BMDC Registration Certificate"],
+      "Engineer": ["IEB Membership Certificate"],
+      "Lawyer": ["Bangladesh Bar Council Certificate"],
+      "Teacher": ["Appointment Letter or Institutional Certificate"],
+      "Business": ["Trade License or TIN Certificate"],
+      "Retired": ["Pension Book or Retirement Certificate"],
+      "Expatriate": ["Work Permit or Visa Copy"],
+      "Other": []
+    }
+  },
+  "passport_rules": {
+    "validity_rules": {
+      "minor": {
+        "max_age": 17,
+        "allowed_validity_years": [5],
+        "required_id": "Birth Registration",
+        "note": "Applicants under 18 can only obtain a 5-year passport."
+      },
+      "adult": {
+        "min_age": 18,
+        "max_age": 65,
+        "allowed_validity_years": [5, 10],
+        "required_id": "NID",
+        "note": "Adults between 18 and 65 are eligible for either 5-year or 10-year passports."
+      },
+      "senior": {
+        "min_age": 66,
+        "allowed_validity_years": [5],
+        "required_id": "NID",
+        "note": "Seniors above 65 can only obtain a 5-year passport."
+      }
+    },
+    "page_options": [48, 64],
+    "delivery_types": ["Regular", "Express", "Super Express"],
+    "delivery_time": {
+      "Regular": "15-21 working days",
+      "Express": "7-10 working days",
+      "Super Express": "2-3 working days"
+    }
+  },
+  "government_rules": {
+    "requires_go_or_noc": true,
+    "note": "Government employees must submit GO or NOC from their department head before applying.",
+    "issuing_authority": "Respective Ministry or Department Head"
+  },
+  "minor_rules": {
+    "max_age": 17,
+    "validity": 5,
+    "required_docs": ["Birth Registration", "Father NID", "Mother NID"],
+    "note": "For minors under 18, parents must be present during application submission."
+  },
+  "metadata": {
+    "last_updated": "2026-01-01",
+    "source": "Bangladesh Department of Immigration and Passports",
+    "currency": "BDT",
+    "vat_applicable": false,
+    "note": "Fees are as per official 2026 Bangladesh e-Passport schedule."
+  }
+}

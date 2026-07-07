@@ -1,0 +1,70 @@
+{
+  "policy_version": "2026-v1",
+  "effective_date": "2026-01-01",
+  "issuing_authority": "Bangladesh Department of Immigration and Passports (DIP)",
+  "legal_reference": "Passport Act 1973 (amended 2011)",
+
+  "eligibility_rules": [
+    {
+      "rule_id": "AGE_MINOR",
+      "condition": "age < 18",
+      "allowed_validity": [5],
+      "required_id": "Birth Registration Certificate",
+      "additional_docs": ["Father NID", "Mother NID"],
+      "notes": "Minor applicants (below 18 years) are only eligible for a 5-year passport. Both parents must be present at the time of application submission."
+    },
+    {
+      "rule_id": "AGE_ADULT",
+      "condition": "18 <= age <= 65",
+      "allowed_validity": [5, 10],
+      "required_id": "National ID Card (NID)",
+      "additional_docs": [],
+      "notes": "Adult applicants between 18-65 years of age are eligible for either 5-year or 10-year passports based on preference."
+    },
+    {
+      "rule_id": "AGE_SENIOR",
+      "condition": "age > 65",
+      "allowed_validity": [5],
+      "required_id": "National ID Card (NID)",
+      "additional_docs": [],
+      "notes": "Senior applicants above 65 are only eligible for a 5-year passport."
+    }
+  ],
+
+  "special_conditions": [
+    {
+      "condition_id": "GOVT_EMPLOYEE",
+      "trigger": "is_government_employee == true",
+      "additional_docs": ["GO or NOC from department head"],
+      "notes": "Government employees require a Government Order (GO) or No Objection Certificate (NOC) from their department."
+    },
+    {
+      "condition_id": "NAME_CHANGE",
+      "trigger": "has_name_change == true",
+      "additional_docs": ["Marriage Certificate (for women)", "Gazette Notification (for other changes)"],
+      "notes": "Applicants with name changes must submit supporting legal documents."
+    },
+    {
+      "condition_id": "NO_NID_ADULT",
+      "trigger": "has_nid == false AND age >= 18",
+      "action": "REJECT",
+      "notes": "Adults without NID cannot proceed. Application must be rejected until NID is obtained."
+    }
+  ],
+
+  "fee_policy": {
+    "currency": "BDT (Bangladeshi Taka)",
+    "vat_applicable": false,
+    "payment_methods": ["Sonali Bank (Online/Branch)", "Dutch Bangla Bank (DBBL)"],
+    "notes": "Fees must be paid before application submission. Payment slip is a mandatory document."
+  },
+
+  "warnings": [
+    "Submitting false information is a criminal offense under the Passport Act.",
+    "Any discrepancy in documents may result in application rejection.",
+    "Government employees applying without GO/NOC face legal consequences.",
+    "Minors must have a parent present during submission."
+  ],
+
+  "disclaimer": "This policy data is maintained for reference purposes. Always verify with the official Bangladesh e-Passport website (www.epassport.gov.bd) for the most current information."
+}
